@@ -1,13 +1,13 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img alt="AQLYRO" src="assets/logo-light.svg" width="360">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets">
+    <img alt="AQLYRO" src="2.svg" width="360">
+  </picture>
 
-**Software that makes life easier without taking your data.**
+  **Software that makes life easier without taking your data.**
 
-Privacy-first. Open source. Built in Morocco.
+  Privacy-first. Open source. Built in Morocco.
 
 </div>
 
